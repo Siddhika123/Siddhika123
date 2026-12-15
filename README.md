@@ -6,13 +6,6 @@
 
 </div>
 
-<div align="center">
-
-[![Total stars](https://img.shields.io/github/stars/Siddhika123?style=for-the-badge&logo=github&color=7C3AED)](https://github.com/Siddhika123?tab=repositories)
-[![Followers](https://img.shields.io/github/followers/Siddhika123?style=for-the-badge&logo=github&color=6366F1)](https://github.com/Siddhika123?tab=followers)
-
-</div>
-
 ## About me
 
 I'm a software engineer interested in building intuitive web applications, solving algorithmic problems, and exploring practical applications of AI. I enjoy working across the frontend and backend and turning ideas into working software.
@@ -32,20 +25,38 @@ I'm a software engineer interested in building intuitive web applications, solvi
 
 ## Featured projects
 
-| Project | Focus | Stars |
-| --- | --- | --- |
-| [Doctor Appointment Booking System](https://github.com/Siddhika123/Doctor-Appointment-Booking-System) | Healthcare appointment booking | [![Stars](https://img.shields.io/github/stars/Siddhika123/Doctor-Appointment-Booking-System?style=flat&color=7C3AED)](https://github.com/Siddhika123/Doctor-Appointment-Booking-System/stargazers) |
-| [Pet Care AI ChatBot](https://github.com/Siddhika123/Pet-Care-AI-ChatBot) | AI-powered pet care assistance | [![Stars](https://img.shields.io/github/stars/Siddhika123/Pet-Care-AI-ChatBot?style=flat&color=7C3AED)](https://github.com/Siddhika123/Pet-Care-AI-ChatBot/stargazers) |
-| [Advanced Driver Assistance System](https://github.com/Siddhika123/Advanced-Driver-Assistance-System) | Intelligent driver assistance | [![Stars](https://img.shields.io/github/stars/Siddhika123/Advanced-Driver-Assistance-System?style=flat&color=7C3AED)](https://github.com/Siddhika123/Advanced-Driver-Assistance-System/stargazers) |
-| [Hostel Management System](https://github.com/Siddhika123/Hostel-Management-System--Mern) | MERN stack application | [![Stars](https://img.shields.io/github/stars/Siddhika123/Hostel-Management-System--Mern?style=flat&color=7C3AED)](https://github.com/Siddhika123/Hostel-Management-System--Mern/stargazers) |
-| [MoodSync](https://github.com/Siddhika123/CINS467-MoodSync) | Mood-focused application | [![Stars](https://img.shields.io/github/stars/Siddhika123/CINS467-MoodSync?style=flat&color=7C3AED)](https://github.com/Siddhika123/CINS467-MoodSync/stargazers) |
-| [Handwritten Digits](https://github.com/Siddhika123/Handwritten-Digits-Sp25) | Handwritten digit recognition | [![Stars](https://img.shields.io/github/stars/Siddhika123/Handwritten-Digits-Sp25?style=flat&color=7C3AED)](https://github.com/Siddhika123/Handwritten-Digits-Sp25/stargazers) |
+<table>
+<tr>
+<td width="50%" valign="top"><h3><a href="https://github.com/Siddhika123/Doctor-Appointment-Booking-System">Doctor Appointment Booking System</a></h3><p>Healthcare appointment booking</p><a href="https://github.com/Siddhika123/Doctor-Appointment-Booking-System"><img src="https://img.shields.io/badge/View%20project-7C3AED?style=flat-square&logo=github&logoColor=white" alt="View project" /></a></td>
+<td width="50%" valign="top"><h3><a href="https://github.com/Siddhika123/Pet-Care-AI-ChatBot">Pet Care AI ChatBot</a></h3><p>AI-powered pet care assistance</p><a href="https://github.com/Siddhika123/Pet-Care-AI-ChatBot"><img src="https://img.shields.io/badge/View%20project-7C3AED?style=flat-square&logo=github&logoColor=white" alt="View project" /></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3><a href="https://github.com/Siddhika123/Advanced-Driver-Assistance-System">Advanced Driver Assistance System</a></h3><p>Intelligent driver assistance</p><a href="https://github.com/Siddhika123/Advanced-Driver-Assistance-System"><img src="https://img.shields.io/badge/View%20project-7C3AED?style=flat-square&logo=github&logoColor=white" alt="View project" /></a></td>
+<td width="50%" valign="top"><h3><a href="https://github.com/Siddhika123/Hostel-Management-System--Mern">Hostel Management System</a></h3><p>MERN stack application</p><a href="https://github.com/Siddhika123/Hostel-Management-System--Mern"><img src="https://img.shields.io/badge/View%20project-7C3AED?style=flat-square&logo=github&logoColor=white" alt="View project" /></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3><a href="https://github.com/Siddhika123/CINS467-MoodSync">MoodSync</a></h3><p>Mood-focused application</p><a href="https://github.com/Siddhika123/CINS467-MoodSync"><img src="https://img.shields.io/badge/View%20project-7C3AED?style=flat-square&logo=github&logoColor=white" alt="View project" /></a></td>
+<td width="50%" valign="top"><h3><a href="https://github.com/Siddhika123/Handwritten-Digits-Sp25">Handwritten Digits</a></h3><p>Handwritten digit recognition</p><a href="https://github.com/Siddhika123/Handwritten-Digits-Sp25"><img src="https://img.shields.io/badge/View%20project-7C3AED?style=flat-square&logo=github&logoColor=white" alt="View project" /></a></td>
+</tr>
+</table>
+
+## Problem solving · LeetCode
+
+<div align="center">
+
+[![LeetCode statistics](https://leetcard.jacoblin.cool/siddhikseth27?theme=dark&font=Fira%20Code&ext=heatmap)](https://leetcode.com/u/siddhikseth27/)
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-siddhikseth27-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/siddhikseth27/)
+
+</div>
+
+I practice data structures and algorithms in Java, including trees, graphs, dynamic programming, binary search and heaps.
 
 ## GitHub activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Siddhika123&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Siddhika123&show_icons=true&theme=tokyonight&hide_border=true&hide=stars" alt="GitHub statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Siddhika123&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=Siddhika123&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
