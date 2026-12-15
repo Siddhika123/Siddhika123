@@ -51,21 +51,6 @@ I'm a software engineer interested in building intuitive web applications, solvi
 
 I practice data structures and algorithms in Java, including trees, graphs, dynamic programming, binary search and heaps.
 
-## GitHub activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Siddhika123&show_icons=true&theme=tokyonight&hide_border=true&hide=stars" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Siddhika123&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=Siddhika123&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
-</div>
-
-## Contribution graph
-
-[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Siddhika123&theme=tokyo-night&hide_border=true)](https://github.com/Siddhika123)
-
 ## Connect with me
 
 [![GitHub](https://img.shields.io/badge/GitHub-Siddhika123-181717?style=for-the-badge&logo=github)](https://github.com/Siddhika123)
