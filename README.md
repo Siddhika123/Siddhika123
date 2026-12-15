@@ -44,7 +44,6 @@ I'm a software engineer interested in building intuitive web applications, solvi
 
 <div align="center">
 
-[![LeetCode statistics](https://leetcard.jacoblin.cool/siddhikseth27?theme=dark&font=Fira%20Code&ext=heatmap)](https://leetcode.com/u/siddhikseth27/)
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-siddhikseth27-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/siddhikseth27/)
 
