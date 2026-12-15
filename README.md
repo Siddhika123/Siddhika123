@@ -6,6 +6,13 @@
 
 </div>
 
+<div align="center">
+
+[![Total stars](https://img.shields.io/github/stars/Siddhika123?style=for-the-badge&logo=github&color=7C3AED)](https://github.com/Siddhika123?tab=repositories)
+[![Followers](https://img.shields.io/github/followers/Siddhika123?style=for-the-badge&logo=github&color=6366F1)](https://github.com/Siddhika123?tab=followers)
+
+</div>
+
 ## About me
 
 I'm a software engineer interested in building intuitive web applications, solving algorithmic problems, and exploring practical applications of AI. I enjoy working across the frontend and backend and turning ideas into working software.
@@ -25,14 +32,14 @@ I'm a software engineer interested in building intuitive web applications, solvi
 
 ## Featured projects
 
-| Project | Focus |
-| --- | --- |
-| [Doctor Appointment Booking System](https://github.com/Siddhika123/Doctor-Appointment-Booking-System) | Healthcare appointment booking |
-| [Pet Care AI ChatBot](https://github.com/Siddhika123/Pet-Care-AI-ChatBot) | AI-powered pet care assistance |
-| [Advanced Driver Assistance System](https://github.com/Siddhika123/Advanced-Driver-Assistance-System) | Intelligent driver assistance |
-| [Hostel Management System](https://github.com/Siddhika123/Hostel-Management-System--Mern) | MERN stack application |
-| [MoodSync](https://github.com/Siddhika123/CINS467-MoodSync) | Mood-focused application |
-| [Handwritten Digits](https://github.com/Siddhika123/Handwritten-Digits-Sp25) | Handwritten digit recognition |
+| Project | Focus | Stars |
+| --- | --- | --- |
+| [Doctor Appointment Booking System](https://github.com/Siddhika123/Doctor-Appointment-Booking-System) | Healthcare appointment booking | [![Stars](https://img.shields.io/github/stars/Siddhika123/Doctor-Appointment-Booking-System?style=flat&color=7C3AED)](https://github.com/Siddhika123/Doctor-Appointment-Booking-System/stargazers) |
+| [Pet Care AI ChatBot](https://github.com/Siddhika123/Pet-Care-AI-ChatBot) | AI-powered pet care assistance | [![Stars](https://img.shields.io/github/stars/Siddhika123/Pet-Care-AI-ChatBot?style=flat&color=7C3AED)](https://github.com/Siddhika123/Pet-Care-AI-ChatBot/stargazers) |
+| [Advanced Driver Assistance System](https://github.com/Siddhika123/Advanced-Driver-Assistance-System) | Intelligent driver assistance | [![Stars](https://img.shields.io/github/stars/Siddhika123/Advanced-Driver-Assistance-System?style=flat&color=7C3AED)](https://github.com/Siddhika123/Advanced-Driver-Assistance-System/stargazers) |
+| [Hostel Management System](https://github.com/Siddhika123/Hostel-Management-System--Mern) | MERN stack application | [![Stars](https://img.shields.io/github/stars/Siddhika123/Hostel-Management-System--Mern?style=flat&color=7C3AED)](https://github.com/Siddhika123/Hostel-Management-System--Mern/stargazers) |
+| [MoodSync](https://github.com/Siddhika123/CINS467-MoodSync) | Mood-focused application | [![Stars](https://img.shields.io/github/stars/Siddhika123/CINS467-MoodSync?style=flat&color=7C3AED)](https://github.com/Siddhika123/CINS467-MoodSync/stargazers) |
+| [Handwritten Digits](https://github.com/Siddhika123/Handwritten-Digits-Sp25) | Handwritten digit recognition | [![Stars](https://img.shields.io/github/stars/Siddhika123/Handwritten-Digits-Sp25?style=flat&color=7C3AED)](https://github.com/Siddhika123/Handwritten-Digits-Sp25/stargazers) |
 
 ## GitHub activity
 
@@ -44,6 +51,10 @@ I'm a software engineer interested in building intuitive web applications, solvi
 <img src="https://streak-stats.demolab.com?user=Siddhika123&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
+
+## Contribution graph
+
+[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Siddhika123&theme=tokyo-night&hide_border=true)](https://github.com/Siddhika123)
 
 ## Connect with me
 
